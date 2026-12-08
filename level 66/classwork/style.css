@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#main {
+    display: grid;
+
+
+    ;
+}
+#create {
+    background-color:hsl(31, 66%, 93%) ;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    grid-area: first;
+}
+
+
+
+#social {
+    background-color: hsl(256, 67%, 59%);
+    text-align: center;
+
+}
+
+#media {
+    background-color:hsl(254, 88%, 90%) ;
+    text-align: center;
+}
+
+
+
+#write {
+    background-color: hsl(39, 100%, 71%);
+    text-align: center;
+}
