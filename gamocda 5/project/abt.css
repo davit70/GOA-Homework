@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Black+Ops+One&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Honk:MORF@15&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Black+Ops+One&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Honk:MORF@15&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&family=Passero+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Bitcount+Ink:wght@100..900&family=Black+Ops+One&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Honk:MORF@15&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&family=Passero+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Bitcount+Ink:wght@100..900&family=Black+Ops+One&family=Bungee+Tint&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Honk:MORF@15&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&family=Passero+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+* {
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body {
+    height: 100vh;
+    
+}
+
+#head {
+    font-family: "Black Ops One";
+    background-color: crimson;
+    width: 1550px;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 2px black solid;
+    position: sticky;
+    top: 0px;
+}
+
+#abt {
+    margin-left: 430px;
+    align-self: center;
+    color: rgb(0, 203, 248) ;
+    text-decoration: overline underline black;
+    border-radius: 5px;
+
+}
+
+#abt:hover {
+    background-color: orangered;
+    transition: all 0.3s ;
+}
+#lang {
+    align-self: center;
+    position: relative;
+    right: 780px;
+
+}
+select:hover {
+    background-color: lime;
+    transition: all 0.3s ease-in-out;
+    color: crimson;
+
+}
+
+
+
+select {
+
+    border: none;
+    background-color: orangered;
+    color: rgb(0, 203, 248);
+    font-weight: 900;
+    border-radius: 5px;
+    height: 30px;
+    width: 100px;
+}
+
+p {
+    background-color: aquamarine;
+    border-radius: 5px;
+    font-weight: 900;
+    font-size: larger;
+    color: brown;
+}
+
+img {
+    height: 700px;
+    width: 300px;
+    margin-left: 300px;
+    margin-bottom: 100px;
+    
+}
+
+aside {
+    display: flex;
+    justify-content: flex-end;    
+    position: sticky;
+    left: 1500px;
+    z-index: -1;
+    width: 300px;
+    
+    
+}
+main {
+    background-color: rgb(0, 203, 248);
+    height: 700px;
+    width: 1500px;
+    position: relative;
+    bottom: 904px;
+    z-index: -2;
+}
+#intro {
+    color:crimson;
+    margin-top: 100px;
+    background-color:rgb(0, 203, 248) ;
+    font-family: "passero one";
+    margin-left: 20px;
+    
+
+}
+
+
+#intro2 {
+    font-size: 40px;
+    font-weight: 700;
+    width: 600px;
+    height: 150px;
+    padding: 10px;
+    border-radius: 20px;
+    padding-left: 20px;
+    background-color:rgb(0, 203, 248);
+    font-family: "passero one";
+}
+
+.random {
+    font-family: "bitcount ink" ;
+    background-color: rgb(0, 203, 248);
+    font-size: 20px;
+}
+#p1 {
+    position: relative;
+    left: 600px;
+    transform: rotate(45deg);
+    width: 300px;
+    
+}
+
+
+#p2 {
+    position: relative;
+    left: 900px;
+    bottom: 90px;
+    transform: rotate(-25deg);
+    width: 200px;
+}
+
+#p4 {
+    width: 200px;
+    position: relative;
+    left: 450px;
+    bottom: 220px;
+    transform: skew(20deg);
+    transform:rotate(10deg);
+}
+
+
+#p5 {
+    width: 300px;
+    position: relative;
+    bottom: 90px;
+    transform: rotate(10deg);
+
+}
+
+
+#p6 {
+    width: 250px;
+    position: relative;
+    left: 300px;
+    bottom: 90px;
+    transform: rotate(-20deg);
+}
+
+
+#p7 {
+    width: 100px;
+    position: relative;
+    left: 800px;
+    bottom: 200px;
+}
+
+#laptops {
+    margin-left: 40px;
+    transform: rotate(-2deg);
+    color: crimson;
+    font-family: "bungee tint" ;
+}
+#lapt {
+    position: relative;
+    top: 50px;
+    left: 400px;
+    height: 50px;
+    width: 50px;
+    color: darkblue;
+}
+
+
+#gamepad {
+    position: relative;
+    left: 800px;
+    top: 50px;
+    height: 60px;
+    width: 70px;
+    transform: rotate(20deg) ;
+    color: red;
+    
+
+}
+
+#homepage {
+    display: inline-block;
+    font-size: 30px;
+    height: 30px;
+    width: 250px;
+    margin-right: 100px;
+    position: relative;
+    top: 30px;
+    text-decoration: none;
+    color: rgb(0, 203, 248);
+    transition: all 1s;
+
+}
+
+
+#homepage:hover {
+    
+    transform: rotate(2deg) translateY(-10px);
+    color: chartreuse;
+    
+}
+
+#foot {
+    background-color: purple;
+    height: 150px;
+    width: 1550px;
+    position: relative;
+    bottom: 910px;
+    border-top: 2px black solid;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+
+@media (max_width: 700px) {
+    main {
+        flex-direction: column;
+    }
+}

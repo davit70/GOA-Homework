@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Geo:ital@0;1&display=swap');
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Geo';
+    background-color: rgb(0, 203, 248);
+}
+
+
+#head {
+    height: 100px;
+    width: 100%;
+    background-color: crimson;
+    border-bottom: 3px solid black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 26px;
+    font-weight: 700;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+
+
+select {
+    border: none;
+    background-color: orangered;
+    color: rgb(0, 203, 248);
+    font-weight: 900;
+    border-radius: 5px;
+    height: 30px;
+    width: 110px;
+    font-family: 'Geo';
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+select:hover {
+    background-color: lime;
+    color: crimson;
+}
+
+#selectlanguage {
+    color: brown;
+    background-color: aquamarine;
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+#home, #settings {
+    color: rgb(0, 203, 248);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#home:hover, #settings:hover {
+    transform: translateY(-5px);
+    color: lime;
+}
+
+#back {
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    
+    
+}
+#insta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#ig {
+    border-radius: 80px;
+    height: 300px;
+    
+    
+}
+
+#socials {
+    display: flex;
+    justify-content: center;
+    margin-top: 300px;
+    justify-content: space-around;
+}
+
+
+#fb {
+    border-radius: 80px;
+    height: 300px;
+
+}
+
+.fb {
+    text-align: center;
+    font-size: 26px;
+}
+
+
+#email {
+    border-radius: 80px;
+    height: 300px;
+}
+.email {
+    text-align: center;
+    font-size: 26px;
+}
+#emaill {
+    transition: all 0.3s;
+    height: 400px;
+    
+}
+#emaill:hover {
+
+    background-color: yellow;
+    transform: translateY(-20px);
+    color: blue;
+    border-radius: 30px;
+    
+
+}
+
+
+#insta{
+    transition: all 0.3s;
+    height: 400px;
+    padding-bottom: 30px;
+}
+
+#insta:hover {
+        background-color: yellow;
+    transform: translateY(-20px);
+    color: blue;
+    border-radius: 30px;
+    
+}
+
+
+#facebook:hover {
+    background-color: yellow;
+    transform: translateY(-20px);
+    color: blue;
+    border-radius: 30px;
+    
+}
+
+#facebook {
+    transition: all 0.3s;
+    height: 400px;
+    
+}
+#facebook, #insta, #email{
+    cursor: pointer;
+}
